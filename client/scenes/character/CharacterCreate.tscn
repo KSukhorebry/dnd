@@ -1,0 +1,564 @@
+[gd_scene load_steps=3 format=3 uid="uid://cCharacterCreate01"]
+
+[ext_resource type="Script" path="res://scenes/character/CharacterCreate.gd" id="1_charcreate"]
+[ext_resource type="PackedScene" uid="uid://bFullscreenBtn01" path="res://scenes/ui/FullscreenButton.tscn" id="2_fsbtn"]
+
+[node name="CharacterCreate" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_charcreate")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.05, 0.05, 0.07, 1)
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = -24.0
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="Scroll" type="ScrollContainer" parent="Margin"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="VBox" type="VBoxContainer" parent="Margin/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="Header" type="HBoxContainer" parent="Margin/Scroll/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Title" type="Label" parent="Margin/Scroll/VBox/Header"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Создание персонажа"
+vertical_alignment = 1
+
+[node name="HeaderSpacer" type="Control" parent="Margin/Scroll/VBox/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BackButton" type="Button" parent="Margin/Scroll/VBox/Header"]
+layout_mode = 2
+text = "Назад"
+
+[node name="RaceCard" type="PanelContainer" parent="Margin/Scroll/VBox"]
+layout_mode = 2
+
+[node name="RaceMargin" type="MarginContainer" parent="Margin/Scroll/VBox/RaceCard"]
+layout_mode = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 4
+
+[node name="RaceVBox" type="VBoxContainer" parent="Margin/Scroll/VBox/RaceCard/RaceMargin"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="RaceTitle" type="Label" parent="Margin/Scroll/VBox/RaceCard/RaceMargin/RaceVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "Раса"
+
+[node name="RaceHBox" type="HBoxContainer" parent="Margin/Scroll/VBox/RaceCard/RaceMargin/RaceVBox"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="RaceBtnHuman" type="Button" parent="Margin/Scroll/VBox/RaceCard/RaceMargin/RaceVBox/RaceHBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(70, 24)
+text = "Человек"
+
+[node name="RaceBtnDwarf" type="Button" parent="Margin/Scroll/VBox/RaceCard/RaceMargin/RaceVBox/RaceHBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(70, 24)
+text = "Гном"
+
+[node name="InfoCard" type="PanelContainer" parent="Margin/Scroll/VBox"]
+layout_mode = 2
+
+[node name="InfoMargin" type="MarginContainer" parent="Margin/Scroll/VBox/InfoCard"]
+layout_mode = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 4
+
+[node name="InfoVBox" type="VBoxContainer" parent="Margin/Scroll/VBox/InfoCard/InfoMargin"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="InfoTitle" type="Label" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "Персонаж"
+
+[node name="InfoInputRow" type="HBoxContainer" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="LblName" type="Label" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/InfoInputRow"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "Имя"
+
+[node name="NameEdit" type="LineEdit" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/InfoInputRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(120, 0)
+theme_override_font_sizes/font_size = 9
+placeholder_text = "Имя персонажа"
+
+[node name="LblAge" type="Label" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/InfoInputRow"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "Возраст"
+
+[node name="AgeSpin" type="SpinBox" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/InfoInputRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(56, 0)
+max_value = 500.0
+min_value = 1.0
+value = 25.0
+
+[node name="InfoGenderRow" type="HBoxContainer" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="LblGender" type="Label" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/InfoGenderRow"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "Пол"
+
+[node name="GenderHBox" type="HBoxContainer" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/InfoGenderRow"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="GenderBtnMale" type="Button" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/InfoGenderRow/GenderHBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(80, 24)
+text = "Мужской"
+
+[node name="GenderBtnFemale" type="Button" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/InfoGenderRow/GenderHBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(80, 24)
+text = "Женский"
+
+[node name="DerivedGrid" type="GridContainer" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox"]
+layout_mode = 2
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 2
+columns = 5
+
+[node name="LblHp" type="Label" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/DerivedGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "ОЗ"
+
+[node name="LblHpValue" type="Label" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/DerivedGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "0"
+
+[node name="DerivedSpacer1" type="Control" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/DerivedGrid"]
+layout_mode = 2
+custom_minimum_size = Vector2(28, 0)
+
+[node name="LblWeight" type="Label" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/DerivedGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "Переносимый вес"
+
+[node name="LblWeightValue" type="Label" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/DerivedGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "0"
+
+[node name="LblOd" type="Label" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/DerivedGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "ОД"
+
+[node name="LblOdValue" type="Label" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/DerivedGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "0"
+
+[node name="DerivedSpacer2" type="Control" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/DerivedGrid"]
+layout_mode = 2
+custom_minimum_size = Vector2(28, 0)
+
+[node name="LblCritHit" type="Label" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/DerivedGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "Крит попадания %"
+
+[node name="LblCritHitValue" type="Label" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/DerivedGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "0"
+
+[node name="LblMana" type="Label" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/DerivedGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "Мана"
+
+[node name="LblManaValue" type="Label" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/DerivedGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "0"
+
+[node name="DerivedSpacer3" type="Control" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/DerivedGrid"]
+layout_mode = 2
+custom_minimum_size = Vector2(28, 0)
+
+[node name="LblCritMiss" type="Label" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/DerivedGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "Крит промах %"
+
+[node name="LblCritMissValue" type="Label" parent="Margin/Scroll/VBox/InfoCard/InfoMargin/InfoVBox/DerivedGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "0"
+
+[node name="StatsSkillsCard" type="PanelContainer" parent="Margin/Scroll/VBox"]
+layout_mode = 2
+
+[node name="StatsSkillsMargin" type="MarginContainer" parent="Margin/Scroll/VBox/StatsSkillsCard"]
+layout_mode = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 4
+
+[node name="StatsSkillsHBox" type="HBoxContainer" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StatsPanel" type="VBoxContainer" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.5
+theme_override_constants/separation = 4
+
+[node name="StatsHeader" type="HBoxContainer" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="StatsTitle" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsHeader"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "Характеристики"
+
+[node name="StatsPointsLabel" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsHeader"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "Осталось: 5"
+
+[node name="StatsGrid" type="GridContainer" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel"]
+layout_mode = 2
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 2
+columns = 2
+
+[node name="LblStrength" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Сила"
+
+[node name="Strength" type="SpinBox" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+custom_minimum_size = Vector2(48, 0)
+max_value = 10.0
+min_value = 1.0
+value = 5.0
+
+[node name="LblDexterity" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Ловкость"
+
+[node name="Dexterity" type="SpinBox" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+custom_minimum_size = Vector2(48, 0)
+max_value = 10.0
+min_value = 1.0
+value = 5.0
+
+[node name="LblConstitution" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Сложение"
+
+[node name="Constitution" type="SpinBox" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+custom_minimum_size = Vector2(48, 0)
+max_value = 10.0
+min_value = 1.0
+value = 5.0
+
+[node name="LblStamina" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Выносливость"
+
+[node name="Stamina" type="SpinBox" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+custom_minimum_size = Vector2(48, 0)
+max_value = 10.0
+min_value = 1.0
+value = 5.0
+
+[node name="LblVision" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Зрение"
+
+[node name="Vision" type="SpinBox" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+custom_minimum_size = Vector2(48, 0)
+max_value = 10.0
+min_value = 1.0
+value = 5.0
+
+[node name="LblPerception" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Восприятие"
+
+[node name="Perception" type="SpinBox" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+custom_minimum_size = Vector2(48, 0)
+max_value = 10.0
+min_value = 1.0
+value = 5.0
+
+[node name="LblIntelligence" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Интеллект"
+
+[node name="Intelligence" type="SpinBox" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+custom_minimum_size = Vector2(48, 0)
+max_value = 10.0
+min_value = 1.0
+value = 5.0
+
+[node name="LblWisdom" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Мудрость"
+
+[node name="Wisdom" type="SpinBox" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+custom_minimum_size = Vector2(48, 0)
+max_value = 10.0
+min_value = 1.0
+value = 5.0
+
+[node name="LblMind" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Разум"
+
+[node name="Mind" type="SpinBox" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+custom_minimum_size = Vector2(48, 0)
+max_value = 10.0
+min_value = 1.0
+value = 5.0
+
+[node name="LblLuck" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Удача"
+
+[node name="Luck" type="SpinBox" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+custom_minimum_size = Vector2(48, 0)
+max_value = 10.0
+min_value = 1.0
+value = 5.0
+
+[node name="LblSpirit" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Дух"
+
+[node name="Spirit" type="SpinBox" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/StatsPanel/StatsGrid"]
+layout_mode = 2
+custom_minimum_size = Vector2(48, 0)
+max_value = 10.0
+min_value = 1.0
+value = 5.0
+
+[node name="StatsSkillsSpacer" type="Control" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(56, 0)
+size_flags_horizontal = 0
+
+[node name="SkillsPanel" type="VBoxContainer" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = 4
+
+[node name="StatsSkillsRightSpacer" type="Control" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.0
+
+[node name="SkillsHeader" type="HBoxContainer" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/SkillsPanel"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="SkillsTitle" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/SkillsPanel/SkillsHeader"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "Навыки"
+
+[node name="SkillsPointsLabel" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/SkillsPanel/SkillsHeader"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "Очки: 0 / 0"
+
+[node name="CategoriesHBox" type="HBoxContainer" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/SkillsPanel"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="CatCombat" type="VBoxContainer" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/SkillsPanel/CategoriesHBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(88, 0)
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+
+[node name="CatCombatLabel" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/SkillsPanel/CategoriesHBox/CatCombat"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "Боевые"
+
+[node name="CatCombatList" type="VBoxContainer" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/SkillsPanel/CategoriesHBox/CatCombat"]
+layout_mode = 2
+theme_override_constants/separation = 1
+
+[node name="CatSocial" type="VBoxContainer" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/SkillsPanel/CategoriesHBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(88, 0)
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+
+[node name="CatSocialLabel" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/SkillsPanel/CategoriesHBox/CatSocial"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "Социальные"
+
+[node name="CatSocialList" type="VBoxContainer" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/SkillsPanel/CategoriesHBox/CatSocial"]
+layout_mode = 2
+theme_override_constants/separation = 1
+
+[node name="CatCrafts" type="VBoxContainer" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/SkillsPanel/CategoriesHBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(88, 0)
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+
+[node name="CatCraftsLabel" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/SkillsPanel/CategoriesHBox/CatCrafts"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "Ремесленные"
+
+[node name="CatCraftsList" type="VBoxContainer" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/SkillsPanel/CategoriesHBox/CatCrafts"]
+layout_mode = 2
+theme_override_constants/separation = 1
+
+[node name="CatMagic" type="VBoxContainer" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/SkillsPanel/CategoriesHBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(88, 0)
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+
+[node name="CatMagicLabel" type="Label" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/SkillsPanel/CategoriesHBox/CatMagic"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "Магия"
+
+[node name="CatMagicList" type="VBoxContainer" parent="Margin/Scroll/VBox/StatsSkillsCard/StatsSkillsMargin/StatsSkillsHBox/SkillsPanel/CategoriesHBox/CatMagic"]
+layout_mode = 2
+theme_override_constants/separation = 1
+
+[node name="FeatsCard" type="PanelContainer" parent="Margin/Scroll/VBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="FeatsMargin" type="MarginContainer" parent="Margin/Scroll/VBox/FeatsCard"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 4
+
+[node name="FeatsVBox" type="VBoxContainer" parent="Margin/Scroll/VBox/FeatsCard/FeatsMargin"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="FeatsTitle" type="Label" parent="Margin/Scroll/VBox/FeatsCard/FeatsMargin/FeatsVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "Перки"
+
+[node name="FeatsGrid" type="GridContainer" parent="Margin/Scroll/VBox/FeatsCard/FeatsMargin/FeatsVBox"]
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 6
+columns = 6
+size_flags_horizontal = 3
+
+[node name="Buttons" type="HBoxContainer" parent="Margin/Scroll/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="ButtonsSpacer" type="Control" parent="Margin/Scroll/VBox/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CreateButton" type="Button" parent="Margin/Scroll/VBox/Buttons"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 22)
+disabled = true
+text = "Создать"
+
+[node name="BackButton2" type="Button" parent="Margin/Scroll/VBox/Buttons"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 22)
+text = "Назад"
+
+[node name="FullscreenBtn" parent="." instance=ExtResource("2_fsbtn")]
+offset_left = -32.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = 24.0

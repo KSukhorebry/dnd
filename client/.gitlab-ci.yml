@@ -1,0 +1,14 @@
+stages:
+  - deploy
+
+deploy:
+  stage: deploy
+  script:
+    - GODOT=~/.local/share/godot/export_templates/4.6.stable
+    - ./run_web.sh
+    - echo "Deploying to $DEPLOY_PATH"
+    - rm -rf /var/www/dnd/client/*
+    - mkdir -p /var/www/dnd/client/
+    - cp -r build/web/* /var/www/dnd/client/
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

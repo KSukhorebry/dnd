@@ -1,0 +1,147 @@
+[gd_scene load_steps=3 format=3 uid="uid://cWorldSelect01"]
+
+[ext_resource type="Script" path="res://scenes/world/WorldSelect.gd" id="1_worldselect"]
+[ext_resource type="PackedScene" uid="uid://bFullscreenBtn01" path="res://scenes/ui/FullscreenButton.tscn" id="2_fsbtn"]
+
+[node name="WorldSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_worldselect")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.05, 0.05, 0.07, 1)
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 48.0
+offset_top = 48.0
+offset_right = -48.0
+offset_bottom = -48.0
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="VBox" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Header" type="HBoxContainer" parent="Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="Margin/VBox/Header"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Выбор мира"
+vertical_alignment = 1
+
+[node name="CharacterLabel" type="Label" parent="Margin/VBox/Header"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = ""
+vertical_alignment = 1
+
+[node name="Scroll" type="ScrollContainer" parent="Margin/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+custom_minimum_size = Vector2(0, 320)
+
+[node name="SectionsHBox" type="HBoxContainer" parent="Margin/VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 24
+
+[node name="AllSection" type="VBoxContainer" parent="Margin/VBox/Scroll/SectionsHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(220, 0)
+theme_override_constants/separation = 8
+
+[node name="AllLabel" type="Label" parent="Margin/VBox/Scroll/SectionsHBox/AllSection"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Созданные миры"
+
+[node name="AllScroll" type="ScrollContainer" parent="Margin/VBox/Scroll/SectionsHBox/AllSection"]
+layout_mode = 2
+size_flags_vertical = 3
+custom_minimum_size = Vector2(0, 280)
+
+[node name="AllWorldsList" type="VBoxContainer" parent="Margin/VBox/Scroll/SectionsHBox/AllSection/AllScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="MySection" type="VBoxContainer" parent="Margin/VBox/Scroll/SectionsHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(220, 0)
+theme_override_constants/separation = 8
+
+[node name="MyLabel" type="Label" parent="Margin/VBox/Scroll/SectionsHBox/MySection"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Миры, созданные мной"
+
+[node name="MyScroll" type="ScrollContainer" parent="Margin/VBox/Scroll/SectionsHBox/MySection"]
+layout_mode = 2
+size_flags_vertical = 3
+custom_minimum_size = Vector2(0, 280)
+
+[node name="MyWorldsList" type="VBoxContainer" parent="Margin/VBox/Scroll/SectionsHBox/MySection/MyScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="CharSection" type="VBoxContainer" parent="Margin/VBox/Scroll/SectionsHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(220, 0)
+theme_override_constants/separation = 8
+
+[node name="CharLabel" type="Label" parent="Margin/VBox/Scroll/SectionsHBox/CharSection"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Миры с участием персонажа"
+
+[node name="CharScroll" type="ScrollContainer" parent="Margin/VBox/Scroll/SectionsHBox/CharSection"]
+layout_mode = 2
+size_flags_vertical = 3
+custom_minimum_size = Vector2(0, 280)
+
+[node name="CharacterWorldsList" type="VBoxContainer" parent="Margin/VBox/Scroll/SectionsHBox/CharSection/CharScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Footer" type="HBoxContainer" parent="Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BackBtn" type="Button" parent="Margin/VBox/Footer"]
+layout_mode = 2
+text = "Назад"
+
+[node name="Spacer" type="Control" parent="Margin/VBox/Footer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CreateWorldBtn" type="Button" parent="Margin/VBox/Footer"]
+layout_mode = 2
+text = "Создать новый мир"
+
+[node name="FullscreenBtn" parent="." instance=ExtResource("2_fsbtn")]

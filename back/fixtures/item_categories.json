@@ -1,0 +1,380 @@
+[
+  {
+    "model": "items.itemcategory",
+    "pk": 1,
+    "fields": {
+      "name": "Всё",
+      "slug": "all",
+      "parent": null,
+      "description": "",
+      "is_equippable_category": false,
+      "is_material": false,
+      "lft": 1,
+      "rght": 42,
+      "tree_id": 1,
+      "level": 0,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 2,
+    "fields": {
+      "name": "Материалы",
+      "slug": "materials",
+      "parent": 1,
+      "description": "",
+      "is_equippable_category": false,
+      "is_material": true,
+      "lft": 2,
+      "rght": 13,
+      "tree_id": 1,
+      "level": 1,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 3,
+    "fields": {
+      "name": "Металлы",
+      "slug": "metals",
+      "parent": 2,
+      "description": "",
+      "is_equippable_category": false,
+      "is_material": true,
+      "lft": 3,
+      "rght": 8,
+      "tree_id": 1,
+      "level": 2,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 4,
+    "fields": {
+      "name": "Железо",
+      "slug": "iron",
+      "parent": 3,
+      "description": "",
+      "is_equippable_category": false,
+      "is_material": true,
+      "lft": 4,
+      "rght": 5,
+      "tree_id": 1,
+      "level": 3,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 5,
+    "fields": {
+      "name": "Сталь",
+      "slug": "steel",
+      "parent": 3,
+      "description": "",
+      "is_equippable_category": false,
+      "is_material": true,
+      "lft": 6,
+      "rght": 7,
+      "tree_id": 1,
+      "level": 3,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 6,
+    "fields": {
+      "name": "Ткани",
+      "slug": "fabrics",
+      "parent": 2,
+      "description": "",
+      "is_equippable_category": false,
+      "is_material": true,
+      "lft": 9,
+      "rght": 10,
+      "tree_id": 1,
+      "level": 2,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 7,
+    "fields": {
+      "name": "Камни",
+      "slug": "stones",
+      "parent": 2,
+      "description": "",
+      "is_equippable_category": false,
+      "is_material": true,
+      "lft": 11,
+      "rght": 12,
+      "tree_id": 1,
+      "level": 2,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 8,
+    "fields": {
+      "name": "Экипировка",
+      "slug": "equipment",
+      "parent": 1,
+      "description": "",
+      "is_equippable_category": true,
+      "is_material": false,
+      "lft": 14,
+      "rght": 27,
+      "tree_id": 1,
+      "level": 1,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 9,
+    "fields": {
+      "name": "Одежда",
+      "slug": "clothing",
+      "parent": 8,
+      "description": "",
+      "is_equippable_category": true,
+      "is_material": false,
+      "lft": 15,
+      "rght": 22,
+      "tree_id": 1,
+      "level": 2,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 10,
+    "fields": {
+      "name": "Верхняя одежда",
+      "slug": "outerwear",
+      "parent": 9,
+      "description": "",
+      "is_equippable_category": true,
+      "is_material": false,
+      "lft": 16,
+      "rght": 17,
+      "tree_id": 1,
+      "level": 3,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 11,
+    "fields": {
+      "name": "Перчатки",
+      "slug": "gloves",
+      "parent": 9,
+      "description": "",
+      "is_equippable_category": true,
+      "is_material": false,
+      "lft": 18,
+      "rght": 19,
+      "tree_id": 1,
+      "level": 3,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 12,
+    "fields": {
+      "name": "Обувь",
+      "slug": "shoes",
+      "parent": 9,
+      "description": "",
+      "is_equippable_category": true,
+      "is_material": false,
+      "lft": 20,
+      "rght": 21,
+      "tree_id": 1,
+      "level": 3,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 13,
+    "fields": {
+      "name": "Броня",
+      "slug": "armor",
+      "parent": 8,
+      "description": "",
+      "is_equippable_category": true,
+      "is_material": false,
+      "lft": 23,
+      "rght": 24,
+      "tree_id": 1,
+      "level": 2,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 14,
+    "fields": {
+      "name": "Рюкзаки и сумки",
+      "slug": "backpacks_and_bags",
+      "parent": 8,
+      "description": "",
+      "is_equippable_category": true,
+      "is_material": false,
+      "lft": 25,
+      "rght": 26,
+      "tree_id": 1,
+      "level": 2,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 15,
+    "fields": {
+      "name": "Оружие",
+      "slug": "weapons",
+      "parent": 1,
+      "description": "",
+      "is_equippable_category": true,
+      "is_material": false,
+      "lft": 28,
+      "rght": 33,
+      "tree_id": 1,
+      "level": 1,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 16,
+    "fields": {
+      "name": "Холодное",
+      "slug": "melee_weapons",
+      "parent": 15,
+      "description": "",
+      "is_equippable_category": true,
+      "is_material": false,
+      "lft": 29,
+      "rght": 30,
+      "tree_id": 1,
+      "level": 2,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 17,
+    "fields": {
+      "name": "Метательное",
+      "slug": "throwing_weapons",
+      "parent": 15,
+      "description": "",
+      "is_equippable_category": true,
+      "is_material": false,
+      "lft": 31,
+      "rght": 32,
+      "tree_id": 1,
+      "level": 2,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 18,
+    "fields": {
+      "name": "Транспорт",
+      "slug": "transport",
+      "parent": 1,
+      "description": "",
+      "is_equippable_category": false,
+      "is_material": false,
+      "lft": 34,
+      "rght": 41,
+      "tree_id": 1,
+      "level": 1,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 19,
+    "fields": {
+      "name": "Наземный",
+      "slug": "land_transport",
+      "parent": 18,
+      "description": "",
+      "is_equippable_category": false,
+      "is_material": false,
+      "lft": 35,
+      "rght": 36,
+      "tree_id": 1,
+      "level": 2,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 20,
+    "fields": {
+      "name": "Водный",
+      "slug": "water_transport",
+      "parent": 18,
+      "description": "",
+      "is_equippable_category": false,
+      "is_material": false,
+      "lft": 37,
+      "rght": 38,
+      "tree_id": 1,
+      "level": 2,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemcategory",
+    "pk": 21,
+    "fields": {
+      "name": "Воздушный",
+      "slug": "air_transport",
+      "parent": 18,
+      "description": "",
+      "is_equippable_category": false,
+      "is_material": false,
+      "lft": 39,
+      "rght": 40,
+      "tree_id": 1,
+      "level": 2,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  }
+]

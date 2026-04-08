@@ -1,0 +1,15 @@
+Django>=5.0,<6
+django-cors-headers>=4.0
+djangorestframework>=3.14
+djangorestframework-simplejwt>=5.3
+django-filter>=24.0
+django-mptt>=0.18.0
+channels>=4.0
+daphne>=4.0
+gunicorn>=21.0
+psycopg2-binary>=2.9
+whitenoise>=6.6
+pytest>=7.0
+pytest-django>=4.5
+pytest-asyncio>=0.21
+pytest-cov>=4.0

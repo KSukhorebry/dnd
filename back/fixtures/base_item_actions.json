@@ -1,0 +1,86 @@
+[
+  {
+    "model": "items.baseitemaction",
+    "pk": 1,
+    "fields": {
+      "base_item": 3,
+      "action": 1,
+      "ap_cost_override": 2,
+      "sort_order": 10,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.baseitemaction",
+    "pk": 2,
+    "fields": {
+      "base_item": 3,
+      "action": 6,
+      "ap_cost_override": 3,
+      "sort_order": 20,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.baseitemaction",
+    "pk": 3,
+    "fields": {
+      "base_item": 3,
+      "action": 7,
+      "ap_cost_override": 2,
+      "sort_order": 21,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.baseitemaction",
+    "pk": 4,
+    "fields": {
+      "base_item": 3,
+      "action": 5,
+      "ap_cost_override": 4,
+      "sort_order": 22,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.baseitemaction",
+    "pk": 5,
+    "fields": {
+      "base_item": 3,
+      "action": 8,
+      "ap_cost_override": 1,
+      "sort_order": 23,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.baseitemaction",
+    "pk": 6,
+    "fields": {
+      "base_item": 2,
+      "action": 1,
+      "ap_cost_override": 1,
+      "sort_order": 10,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.baseitemaction",
+    "pk": 7,
+    "fields": {
+      "base_item": 2,
+      "action": 2,
+      "ap_cost_override": null,
+      "sort_order": 11,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  }
+]

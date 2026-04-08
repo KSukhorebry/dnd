@@ -1,0 +1,86 @@
+[
+  {
+    "model": "items.iteminstance",
+    "pk": 1,
+    "fields": {
+      "base_item": 1,
+      "owner": null,
+      "parent_item": null,
+      "container_slot": null,
+      "nesting_depth": 0,
+      "is_equipped": false,
+      "current_wear_preset": null,
+      "equip_layer_order": 0,
+      "held_hand": "none",
+      "world_x": 10.0,
+      "world_y": 20.0,
+      "world_z": 0.0,
+      "quantity": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.iteminstance",
+    "pk": 2,
+    "fields": {
+      "base_item": 4,
+      "owner": null,
+      "parent_item": null,
+      "container_slot": null,
+      "nesting_depth": 0,
+      "is_equipped": false,
+      "current_wear_preset": null,
+      "equip_layer_order": 0,
+      "held_hand": "none",
+      "world_x": 11.0,
+      "world_y": 21.0,
+      "world_z": 0.0,
+      "quantity": 1,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.iteminstance",
+    "pk": 3,
+    "fields": {
+      "base_item": 1,
+      "owner": null,
+      "parent_item": 2,
+      "container_slot": 1,
+      "nesting_depth": 1,
+      "is_equipped": false,
+      "current_wear_preset": null,
+      "equip_layer_order": 0,
+      "held_hand": "none",
+      "world_x": null,
+      "world_y": null,
+      "world_z": null,
+      "quantity": 3,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.iteminstance",
+    "pk": 4,
+    "fields": {
+      "base_item": 2,
+      "owner": null,
+      "parent_item": null,
+      "container_slot": null,
+      "nesting_depth": 0,
+      "is_equipped": false,
+      "current_wear_preset": null,
+      "equip_layer_order": 0,
+      "held_hand": "none",
+      "world_x": 15.0,
+      "world_y": 25.0,
+      "world_z": 0.0,
+      "quantity": 1,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  }
+]

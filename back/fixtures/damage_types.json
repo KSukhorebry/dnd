@@ -1,0 +1,62 @@
+[
+  {
+    "model": "reference.damagetype",
+    "pk": 1,
+    "fields": {
+      "code": "blunt",
+      "name": "Дробящий",
+      "description": "Урон от тупых ударов: дубина, молот, кулак.",
+      "icon": "",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.damagetype",
+    "pk": 2,
+    "fields": {
+      "code": "cold",
+      "name": "Холод",
+      "description": "Урон холодом и льдом.",
+      "icon": "",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.damagetype",
+    "pk": 3,
+    "fields": {
+      "code": "fire",
+      "name": "Огонь",
+      "description": "Урон огнём и жаром.",
+      "icon": "",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.damagetype",
+    "pk": 4,
+    "fields": {
+      "code": "piercing",
+      "name": "Колющий",
+      "description": "Урон от острия: копьё, стрела, кинжал.",
+      "icon": "",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.damagetype",
+    "pk": 5,
+    "fields": {
+      "code": "slashing",
+      "name": "Рубящий",
+      "description": "Урон от режущей кромки: меч, топор, серп.",
+      "icon": "",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  }
+]

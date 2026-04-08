@@ -1,0 +1,563 @@
+[
+  {
+    "model": "reference.skill",
+    "pk": 1,
+    "fields": {
+      "name_ru": "Двуручный топор",
+      "category": "combat",
+      "code": "two_handed_axe",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 2,
+    "fields": {
+      "name_ru": "Средний топор",
+      "category": "combat",
+      "code": "hand_axe",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 3,
+    "fields": {
+      "name_ru": "Короткий меч",
+      "category": "combat",
+      "code": "short_sword",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 4,
+    "fields": {
+      "name_ru": "Меч",
+      "category": "combat",
+      "code": "sword",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 5,
+    "fields": {
+      "name_ru": "Полуторный меч",
+      "category": "combat",
+      "code": "longsword",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 6,
+    "fields": {
+      "name_ru": "Двуручный меч",
+      "category": "combat",
+      "code": "greatsword",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 7,
+    "fields": {
+      "name_ru": "Кинжал",
+      "category": "combat",
+      "code": "dagger",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 8,
+    "fields": {
+      "name_ru": "Посох",
+      "category": "combat",
+      "code": "staff",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 9,
+    "fields": {
+      "name_ru": "Дубины",
+      "category": "combat",
+      "code": "clubs",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 10,
+    "fields": {
+      "name_ru": "Плеть",
+      "category": "combat",
+      "code": "whip",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 11,
+    "fields": {
+      "name_ru": "Щит",
+      "category": "combat",
+      "code": "shield",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 12,
+    "fields": {
+      "name_ru": "Лук",
+      "category": "combat",
+      "code": "bow",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 13,
+    "fields": {
+      "name_ru": "Арбалет",
+      "category": "combat",
+      "code": "crossbow",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 14,
+    "fields": {
+      "name_ru": "Метание",
+      "category": "combat",
+      "code": "throwing",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 15,
+    "fields": {
+      "name_ru": "Баллистика",
+      "category": "combat",
+      "code": "ballistics",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 16,
+    "fields": {
+      "name_ru": "Рукопашный бой",
+      "category": "combat",
+      "code": "unarmed",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 17,
+    "fields": {
+      "name_ru": "Уклонение",
+      "category": "combat",
+      "code": "evasion",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 18,
+    "fields": {
+      "name_ru": "Двур. огнестрел",
+      "category": "combat",
+      "code": "two_handed_firearms",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 19,
+    "fields": {
+      "name_ru": "Одноруч. огнестрел",
+      "category": "combat",
+      "code": "one_handed_firearms",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 20,
+    "fields": {
+      "name_ru": "Разговор",
+      "category": "social",
+      "code": "conversation",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 21,
+    "fields": {
+      "name_ru": "Медитация",
+      "category": "social",
+      "code": "meditation",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 22,
+    "fields": {
+      "name_ru": "Торг",
+      "category": "social",
+      "code": "trading",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 23,
+    "fields": {
+      "name_ru": "ПМП",
+      "category": "social",
+      "code": "first_aid",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 24,
+    "fields": {
+      "name_ru": "Верховая езда",
+      "category": "social",
+      "code": "riding",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 25,
+    "fields": {
+      "name_ru": "Следопыт",
+      "category": "social",
+      "code": "tracking",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 26,
+    "fields": {
+      "name_ru": "Маскировка",
+      "category": "social",
+      "code": "disguise",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 27,
+    "fields": {
+      "name_ru": "Подкрадывание",
+      "category": "social",
+      "code": "stealth",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 28,
+    "fields": {
+      "name_ru": "Лазанье",
+      "category": "social",
+      "code": "climbing",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 29,
+    "fields": {
+      "name_ru": "Воровство",
+      "category": "social",
+      "code": "pickpocket",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 30,
+    "fields": {
+      "name_ru": "Взлом",
+      "category": "social",
+      "code": "lockpicking",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 31,
+    "fields": {
+      "name_ru": "Устрашение",
+      "category": "social",
+      "code": "intimidation",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 32,
+    "fields": {
+      "name_ru": "Игра",
+      "category": "social",
+      "code": "gaming",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 33,
+    "fields": {
+      "name_ru": "Пение",
+      "category": "social",
+      "code": "singing",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 34,
+    "fields": {
+      "name_ru": "Ловушки",
+      "category": "social",
+      "code": "traps",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 35,
+    "fields": {
+      "name_ru": "Кузнечное дело",
+      "category": "crafts",
+      "code": "blacksmithing",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 36,
+    "fields": {
+      "name_ru": "Механика",
+      "category": "crafts",
+      "code": "mechanics",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 37,
+    "fields": {
+      "name_ru": "Алхимия",
+      "category": "crafts",
+      "code": "alchemy",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 38,
+    "fields": {
+      "name_ru": "Ювелир",
+      "category": "crafts",
+      "code": "jewelcraft",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 39,
+    "fields": {
+      "name_ru": "Археология",
+      "category": "crafts",
+      "code": "archaeology",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 40,
+    "fields": {
+      "name_ru": "Травник",
+      "category": "crafts",
+      "code": "herbalism",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 41,
+    "fields": {
+      "name_ru": "Общемагическая",
+      "category": "magic",
+      "code": "general_magic",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 42,
+    "fields": {
+      "name_ru": "Стихия",
+      "category": "magic",
+      "code": "elemental",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 43,
+    "fields": {
+      "name_ru": "Ритуалы",
+      "category": "magic",
+      "code": "rituals",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 44,
+    "fields": {
+      "name_ru": "Призыв",
+      "category": "magic",
+      "code": "summoning",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 45,
+    "fields": {
+      "name_ru": "Баф/Дебаф",
+      "category": "magic",
+      "code": "buff_debuff",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 46,
+    "fields": {
+      "name_ru": "Жизнь/Смерть",
+      "category": "magic",
+      "code": "life_death",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 47,
+    "fields": {
+      "name_ru": "Руническая магия",
+      "category": "magic",
+      "code": "runic_magic",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 48,
+    "fields": {
+      "name_ru": "Магия крови",
+      "category": "magic",
+      "code": "blood_magic",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 49,
+    "fields": {
+      "name_ru": "Магия природы",
+      "category": "magic",
+      "code": "nature_magic",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 50,
+    "fields": {
+      "name_ru": "Иллюзия, телекинез",
+      "category": "magic",
+      "code": "illusion_telekinesis",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.skill",
+    "pk": 51,
+    "fields": {
+      "name_ru": "Телепатия",
+      "category": "magic",
+      "code": "telepathy",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  }
+]

@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://base_items_popup"]
+
+[ext_resource type="Script" path="res://scenes/character/BaseItemsPopup.gd" id="1_script"]
+
+[node name="BaseItemsPopup" type="CanvasLayer"]
+script = ExtResource("1_script")
+
+[node name="Overlay" type="ColorRect" parent="."]
+layout_mode = 3
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
+
+[node name="SidePanel" type="PanelContainer" parent="."]
+layout_mode = 3
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="SidePanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="VBox" type="VBoxContainer" parent="SidePanel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="HeaderRow" type="HBoxContainer" parent="SidePanel/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="SidePanel/Margin/VBox/HeaderRow"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Базовые предметы"
+vertical_alignment = 1
+
+[node name="Spacer" type="Control" parent="SidePanel/Margin/VBox/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CloseBtn" type="Button" parent="SidePanel/Margin/VBox/HeaderRow"]
+layout_mode = 2
+text = "Закрыть"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="SidePanel/Margin/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CategoriesContainer" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4

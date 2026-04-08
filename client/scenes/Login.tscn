@@ -1,0 +1,115 @@
+[gd_scene load_steps=3 format=3 uid="uid://cLoginScene01"]
+
+[ext_resource type="Script" path="res://scenes/Login.gd" id="1_login"]
+[ext_resource type="PackedScene" uid="uid://bFullscreenBtn01" path="res://scenes/ui/FullscreenButton.tscn" id="2_fsbtn"]
+
+[node name="Login" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_login")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.05, 0.05, 0.07, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="PanelContainer" parent="CenterContainer"]
+layout_mode = 2
+custom_minimum_size = Vector2(360, 0)
+
+[node name="Margin" type="MarginContainer" parent="CenterContainer/Card"]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="VBox" type="VBoxContainer" parent="CenterContainer/Card/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="CenterContainer/Card/Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Вход"
+horizontal_alignment = 1
+
+[node name="Username" type="LineEdit" parent="CenterContainer/Card/Margin/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+placeholder_text = "Имя пользователя"
+
+[node name="Password" type="LineEdit" parent="CenterContainer/Card/Margin/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+secret = true
+placeholder_text = "Пароль"
+
+[node name="LoginButton" type="Button" parent="CenterContainer/Card/Margin/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+text = "Войти"
+
+[node name="RegisterShowButton" type="Button" parent="CenterContainer/Card/Margin/VBox"]
+layout_mode = 2
+text = "Регистрация"
+
+[node name="RegisterForm" type="VBoxContainer" parent="CenterContainer/Card/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+visible = false
+
+[node name="RegisterTitle" type="Label" parent="CenterContainer/Card/Margin/VBox/RegisterForm"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Регистрация"
+horizontal_alignment = 1
+
+[node name="Email" type="LineEdit" parent="CenterContainer/Card/Margin/VBox/RegisterForm"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+placeholder_text = "Почта"
+
+[node name="Password" type="LineEdit" parent="CenterContainer/Card/Margin/VBox/RegisterForm"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+secret = true
+placeholder_text = "Пароль"
+
+[node name="PasswordConfirm" type="LineEdit" parent="CenterContainer/Card/Margin/VBox/RegisterForm"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+secret = true
+placeholder_text = "Подтверждение пароля"
+
+[node name="RegisterSubmitButton" type="Button" parent="CenterContainer/Card/Margin/VBox/RegisterForm"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+text = "Зарегистрировать"
+
+[node name="BackToLoginButton" type="Button" parent="CenterContainer/Card/Margin/VBox/RegisterForm"]
+layout_mode = 2
+text = "Назад к входу"
+
+[node name="StatusLabel" type="Label" parent="CenterContainer/Card/Margin/VBox"]
+layout_mode = 2
+text = ""
+horizontal_alignment = 1
+
+[node name="FullscreenBtn" parent="." instance=ExtResource("2_fsbtn")]

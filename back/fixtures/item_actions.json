@@ -1,0 +1,132 @@
+[
+  {
+    "model": "items.itemaction",
+    "pk": 1,
+    "fields": {
+      "code": "equip",
+      "name": "Надеть",
+      "description": "Надеть предмет (экипировка).",
+      "action_category": "equip",
+      "base_ap_cost": 2,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemaction",
+    "pk": 2,
+    "fields": {
+      "code": "unequip",
+      "name": "Снять",
+      "description": "Снять предмет с экипировки.",
+      "action_category": "equip",
+      "base_ap_cost": 1,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemaction",
+    "pk": 3,
+    "fields": {
+      "code": "hold",
+      "name": "Взять в руку",
+      "description": "Взять предмет в руку.",
+      "action_category": "inventory",
+      "base_ap_cost": 1,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemaction",
+    "pk": 4,
+    "fields": {
+      "code": "drop",
+      "name": "Бросить",
+      "description": "Бросить предмет на землю.",
+      "action_category": "inventory",
+      "base_ap_cost": 1,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemaction",
+    "pk": 5,
+    "fields": {
+      "code": "throw",
+      "name": "Метнуть",
+      "description": "Метнуть предмет в цель.",
+      "action_category": "combat",
+      "base_ap_cost": 3,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemaction",
+    "pk": 6,
+    "fields": {
+      "code": "slash",
+      "name": "Рубящий удар",
+      "description": "Удар режущей кромкой.",
+      "action_category": "combat",
+      "base_ap_cost": 3,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemaction",
+    "pk": 7,
+    "fields": {
+      "code": "stab",
+      "name": "Колющий удар",
+      "description": "Удар остриём.",
+      "action_category": "combat",
+      "base_ap_cost": 2,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemaction",
+    "pk": 8,
+    "fields": {
+      "code": "block",
+      "name": "Блок",
+      "description": "Блок щитом или оружием.",
+      "action_category": "combat",
+      "base_ap_cost": 1,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemaction",
+    "pk": 9,
+    "fields": {
+      "code": "store",
+      "name": "Убрать в контейнер",
+      "description": "Положить предмет в контейнер.",
+      "action_category": "inventory",
+      "base_ap_cost": 1,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.itemaction",
+    "pk": 10,
+    "fields": {
+      "code": "retrieve",
+      "name": "Достать из контейнера",
+      "description": "Достать предмет из контейнера.",
+      "action_category": "inventory",
+      "base_ap_cost": 1,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  }
+]

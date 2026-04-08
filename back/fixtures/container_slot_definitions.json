@@ -1,0 +1,82 @@
+[
+  {
+    "model": "items.containerslotdefinition",
+    "pk": 1,
+    "fields": {
+      "base_item": 4,
+      "code": "main",
+      "name": "Основное отделение",
+      "max_volume_cm3": 30000,
+      "max_weight_grams": 15000,
+      "ap_cost_access": 3,
+      "max_nesting_depth": 2,
+      "sort_order": 10,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.containerslotdefinition",
+    "pk": 2,
+    "fields": {
+      "base_item": 4,
+      "code": "front",
+      "name": "Передний карман",
+      "max_volume_cm3": 3000,
+      "max_weight_grams": 2000,
+      "ap_cost_access": 1,
+      "max_nesting_depth": 1,
+      "sort_order": 20,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.containerslotdefinition",
+    "pk": 3,
+    "fields": {
+      "base_item": 4,
+      "code": "side_l",
+      "name": "Боковой карман (Л)",
+      "max_volume_cm3": 1000,
+      "max_weight_grams": 1000,
+      "ap_cost_access": 1,
+      "max_nesting_depth": 0,
+      "sort_order": 30,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.containerslotdefinition",
+    "pk": 4,
+    "fields": {
+      "base_item": 4,
+      "code": "side_r",
+      "name": "Боковой карман (П)",
+      "max_volume_cm3": 1000,
+      "max_weight_grams": 1000,
+      "ap_cost_access": 1,
+      "max_nesting_depth": 0,
+      "sort_order": 40,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.containerslotdefinition",
+    "pk": 5,
+    "fields": {
+      "base_item": 5,
+      "code": "cargo",
+      "name": "Грузовой отсек",
+      "max_volume_cm3": 500000,
+      "max_weight_grams": 200000,
+      "ap_cost_access": 5,
+      "max_nesting_depth": 3,
+      "sort_order": 10,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  }
+]

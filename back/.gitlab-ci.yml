@@ -1,0 +1,40 @@
+# GitLab CI/CD для executor shell (раннер на том же сервере).
+# Тесты: Python + venv в проекте. Деплой: docker compose из $CI_PROJECT_DIR.
+# На сервере: Python 3.12+, Docker, Docker Compose; в каталоге сборки — .env для compose.
+
+stages:
+  - test
+  - deploy
+
+# ——— Тесты (в shell раннера) ———
+test:
+  stage: test
+  variables:
+    DJANGO_SETTINGS_MODULE: config.settings.test
+  before_script:
+    - python3 -m venv .venv
+    - . .venv/bin/activate
+    - pip install -q -r requirements.txt
+  script:
+    - . .venv/bin/activate && python manage.py check
+    - . .venv/bin/activate && pytest -v
+  cache:
+    key: "${CI_COMMIT_REF_SLUG}-venv"
+    paths: [".venv"]
+
+# ——— Деплой: раннер на сервере, код уже в $CI_PROJECT_DIR ———
+# .env в каталоге сборки. После collectstatic статика копируется в /var/www/static для nginx.
+# Один раз на сервере: sudo mkdir -p /var/www/static && sudo chown gitlab-runner:www-data /var/www/static
+deploy:
+  stage: deploy
+  script:
+    - cd "$CI_PROJECT_DIR"
+    - export DJANGO_CSRF_TRUSTED_ORIGINS="http://localhost:8888,https://dnd.wskitapp.ru"
+    - docker compose -f docker-compose.prod.yml --env-file /home/gitlab-runner/.env up -d --build
+    - docker compose -f docker-compose.prod.yml --env-file /home/gitlab-runner/.env exec -T web python manage.py migrate --noinput
+    - docker compose -f docker-compose.prod.yml --env-file /home/gitlab-runner/.env exec -T web python manage.py collectstatic --noinput
+    - CONTAINER=$(docker compose -f docker-compose.prod.yml --env-file /home/gitlab-runner/.env ps -q web)
+    - mkdir -p /var/www/static
+    - docker cp "$CONTAINER:/app/staticfiles/." /var/www/static/
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

@@ -1,0 +1,132 @@
+[
+  {
+    "model": "reference.perk",
+    "pk": 1,
+    "fields": {
+      "name_ru": "Умелый",
+      "description": "Получаешь владение тремя навыками на выбор.",
+      "cost": 2,
+      "is_active": true,
+      "code": "skilled",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.perk",
+    "pk": 2,
+    "fields": {
+      "name_ru": "Повар (Tasha's)",
+      "description": "+1 к Con/Wis, готовка даёт группе небольшой бонус к восстановлению на коротком отдыхе и «угощения» (временные хиты/поддержка) — приятный саппорт без имбы.",
+      "cost": 1,
+      "is_active": true,
+      "code": "chef",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.perk",
+    "pk": 3,
+    "fields": {
+      "name_ru": "Лекарь",
+      "description": "С аптечкой можешь стабилизировать и лечить союзников заметно лучше; полезно в партиях без сильного хила.",
+      "cost": 1,
+      "is_active": true,
+      "code": "healer",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.perk",
+    "pk": 4,
+    "fields": {
+      "name_ru": "Наблюдательный",
+      "description": "+1 к Int/Wis, +5 к пассивной Внимательности и Расследованию, умеешь читать по губам. Сильно для «детектива», но не для урона.",
+      "cost": 2,
+      "is_active": true,
+      "code": "observant",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.perk",
+    "pk": 5,
+    "fields": {
+      "name_ru": "Острый ум",
+      "description": "+1 к Int, идеальная память на месяц, всегда знаешь стороны света и примерное время до часа — чистая утилити/сюжет.",
+      "cost": 1,
+      "is_active": true,
+      "code": "keen_mind",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.perk",
+    "pk": 6,
+    "fields": {
+      "name_ru": "Атлет",
+      "description": "+1 к Str/Dex, легче карабкаться/вставать, лучше прыжки. Даёт мобильность, но без боевых «комбо».",
+      "cost": 1,
+      "is_active": true,
+      "code": "athlete",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.perk",
+    "pk": 7,
+    "fields": {
+      "name_ru": "Выносливый",
+      "description": "+1 к Con, на лечении через Hit Dice минимальный бросок считается как 2×модификатор Con (приятная «экономика» лечения).",
+      "cost": 2,
+      "is_active": true,
+      "code": "durable",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.perk",
+    "pk": 8,
+    "fields": {
+      "name_ru": "Лингвист",
+      "description": "+1 к Int, знаешь 3 языка и умеешь делать/ломать простые шифры. Отлично для кампаний с интригами/древними текстами.",
+      "cost": 1,
+      "is_active": true,
+      "code": "linguist",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.perk",
+    "pk": 9,
+    "fields": {
+      "name_ru": "Искатель подземелий",
+      "description": "Плюсы против ловушек: легче замечать, меньше урона, преимущество на спасброски от ловушек; ещё быстрее ищешь. Полезно, но ситуативно.",
+      "cost": 2,
+      "is_active": true,
+      "code": "dungeon_delver",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.perk",
+    "pk": 10,
+    "fields": {
+      "name_ru": "Вдохновляющий лидер",
+      "description": "Даёшь группе временные хиты после короткой речи (зависит от Cha). Сильнее в начале игры, но это «поддержка», не про урон.",
+      "cost": 1,
+      "is_active": true,
+      "code": "inspiring_leader",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  }
+]

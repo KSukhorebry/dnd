@@ -1,0 +1,339 @@
+[gd_scene format=3 uid="uid://r4txgocene8f"]
+
+[ext_resource type="Script" uid="uid://bbrvepe5h4shy" path="res://scenes/character/CharacterInventoryPopup.gd" id="1_script"]
+[ext_resource type="Script" uid="uid://cdqfd1sd766bj" path="res://scripts/InventoryManager.gd" id="2_script"]
+
+[node name="CharacterInventoryPopup" type="CanvasLayer" unique_id=1664250436]
+script = ExtResource("1_script")
+
+[node name="Overlay" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
+
+[node name="SidePanel" type="PanelContainer" parent="."]
+layout_mode = 3
+anchors_preset = 6
+anchor_left = 0.5
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="SidePanel" unique_id=784668303]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="VBox" type="VBoxContainer" parent="SidePanel/Margin" unique_id=2133025823]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="HeaderRow" type="HBoxContainer" parent="SidePanel/Margin/VBox" unique_id=20456514]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="SidePanel/Margin/VBox/HeaderRow" unique_id=136582143]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Инвентарь"
+vertical_alignment = 1
+
+[node name="Spacer" type="Control" parent="SidePanel/Margin/VBox/HeaderRow" unique_id=465738850]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BaseItemsBtn" type="Button" parent="SidePanel/Margin/VBox/HeaderRow"]
+layout_mode = 2
+text = "Базовые предметы"
+
+[node name="CloseBtn" type="Button" parent="SidePanel/Margin/VBox/HeaderRow" unique_id=844010264]
+layout_mode = 2
+text = "Закрыть"
+
+[node name="BagsBlock" type="PanelContainer" parent="SidePanel/Margin/VBox" unique_id=400000001]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 72)
+
+[node name="BagsMargin" type="MarginContainer" parent="SidePanel/Margin/VBox/BagsBlock" unique_id=400000004]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 8
+
+[node name="BagsHBox" type="HBoxContainer" parent="SidePanel/Margin/VBox/BagsBlock/BagsMargin" unique_id=400000002]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BagsButtonsVBox" type="VBoxContainer" parent="SidePanel/Margin/VBox/BagsBlock/BagsMargin/BagsHBox" unique_id=400000003]
+layout_mode = 2
+custom_minimum_size = Vector2(88, 0)
+theme_override_constants/separation = 2
+
+[node name="BagBtnAll" type="Button" parent="SidePanel/Margin/VBox/BagsBlock/BagsMargin/BagsHBox/BagsButtonsVBox" unique_id=400000010]
+layout_mode = 2
+toggle_mode = true
+button_pressed = true
+text = "Всё"
+
+[node name="BagBtnHands" type="Button" parent="SidePanel/Margin/VBox/BagsBlock/BagsMargin/BagsHBox/BagsButtonsVBox" unique_id=400000011]
+layout_mode = 2
+toggle_mode = true
+text = "Руки"
+
+[node name="BagItemsPanel" type="PanelContainer" parent="SidePanel/Margin/VBox/BagsBlock/BagsMargin/BagsHBox" unique_id=400000021]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 56)
+
+[node name="BagItemsScroll" type="ScrollContainer" parent="SidePanel/Margin/VBox/BagsBlock/BagsMargin/BagsHBox/BagItemsPanel" unique_id=400000022]
+layout_mode = 2
+
+[node name="BagItemsMargin" type="MarginContainer" parent="SidePanel/Margin/VBox/BagsBlock/BagsMargin/BagsHBox/BagItemsPanel/BagItemsScroll" unique_id=400000024]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 6
+
+[node name="BagItemsContainer" type="VBoxContainer" parent="SidePanel/Margin/VBox/BagsBlock/BagsMargin/BagsHBox/BagItemsPanel/BagItemsScroll/BagItemsMargin" unique_id=400000023]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+
+[node name="BagsStorageSpacer" type="Control" parent="SidePanel/Margin/VBox/BagsBlock/BagsMargin/BagsHBox" unique_id=400000030]
+layout_mode = 2
+custom_minimum_size = Vector2(16, 0)
+
+[node name="StorageItemsPanel" type="PanelContainer" parent="SidePanel/Margin/VBox/BagsBlock/BagsMargin/BagsHBox" unique_id=400000031]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 48)
+
+[node name="StorageItemsScroll" type="ScrollContainer" parent="SidePanel/Margin/VBox/BagsBlock/BagsMargin/BagsHBox/StorageItemsPanel" unique_id=400000032]
+layout_mode = 2
+
+[node name="StorageItemsMargin" type="MarginContainer" parent="SidePanel/Margin/VBox/BagsBlock/BagsMargin/BagsHBox/StorageItemsPanel/StorageItemsScroll" unique_id=400000033]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 6
+
+[node name="StorageItemsContainer" type="VBoxContainer" parent="SidePanel/Margin/VBox/BagsBlock/BagsMargin/BagsHBox/StorageItemsPanel/StorageItemsScroll/StorageItemsMargin" unique_id=400000034]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+
+[node name="StorageButtonsVBox" type="VBoxContainer" parent="SidePanel/Margin/VBox/BagsBlock/BagsMargin/BagsHBox" unique_id=400000040]
+layout_mode = 2
+custom_minimum_size = Vector2(64, 0)
+theme_override_constants/separation = 2
+
+[node name="StorageBtnAll" type="Button" parent="SidePanel/Margin/VBox/BagsBlock/BagsMargin/BagsHBox/StorageButtonsVBox" unique_id=400000041]
+layout_mode = 2
+toggle_mode = true
+button_pressed = true
+text = "Всё"
+
+[node name="StorageBtnLocation" type="Button" parent="SidePanel/Margin/VBox/BagsBlock/BagsMargin/BagsHBox/StorageButtonsVBox" unique_id=400000042]
+layout_mode = 2
+toggle_mode = true
+text = "Локация"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="SidePanel/Margin/VBox" unique_id=300000001]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ContentHBox" type="HBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer" unique_id=300000005]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="GridContainer" type="GridContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox" unique_id=300000002]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 16
+theme_override_constants/v_separation = 12
+columns = 4
+
+[node name="Zone1" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer" unique_id=300000011]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="ZoneLabel" type="Label" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone1" unique_id=300000012]
+layout_mode = 2
+text = "Голова и шея"
+
+[node name="PanelContainer" type="PanelContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone1" unique_id=300000014]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+size_flags_vertical = 3
+
+[node name="ItemsContainer" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone1/PanelContainer" unique_id=300000013]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Zone2" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer" unique_id=300000021]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="ZoneLabel" type="Label" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone2" unique_id=300000022]
+layout_mode = 2
+text = "Верхняя часть корпуса"
+
+[node name="PanelContainer" type="PanelContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone2" unique_id=300000024]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+size_flags_vertical = 3
+
+[node name="ItemsContainer" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone2/PanelContainer" unique_id=300000023]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Zone3" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer" unique_id=300000031]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="ZoneLabel" type="Label" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone3" unique_id=300000032]
+layout_mode = 2
+text = "Плечи / Верх рук"
+
+[node name="PanelContainer" type="PanelContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone3" unique_id=300000034]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+size_flags_vertical = 3
+
+[node name="ItemsContainer" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone3/PanelContainer" unique_id=300000033]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Zone4" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer" unique_id=300000041]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="ZoneLabel" type="Label" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone4" unique_id=300000042]
+layout_mode = 2
+text = "Живот и поясница"
+
+[node name="PanelContainer" type="PanelContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone4" unique_id=300000044]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+size_flags_vertical = 3
+
+[node name="ItemsContainer" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone4/PanelContainer" unique_id=300000043]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Zone5" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer" unique_id=300000051]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="ZoneLabel" type="Label" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone5" unique_id=300000052]
+layout_mode = 2
+text = "Предплечья и кисти"
+
+[node name="PanelContainer" type="PanelContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone5" unique_id=300000054]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+size_flags_vertical = 3
+
+[node name="ItemsContainer" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone5/PanelContainer" unique_id=300000053]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Zone6" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer" unique_id=300000061]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="ZoneLabel" type="Label" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone6" unique_id=300000062]
+layout_mode = 2
+text = "Таз и пах"
+
+[node name="PanelContainer" type="PanelContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone6" unique_id=300000064]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+size_flags_vertical = 3
+
+[node name="ItemsContainer" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone6/PanelContainer" unique_id=300000063]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Zone7" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer" unique_id=300000071]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="ZoneLabel" type="Label" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone7" unique_id=300000072]
+layout_mode = 2
+text = "Бедра / Верх ног"
+
+[node name="PanelContainer" type="PanelContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone7" unique_id=300000074]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+size_flags_vertical = 3
+
+[node name="ItemsContainer" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone7/PanelContainer" unique_id=300000073]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Zone8" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer" unique_id=300000081]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="ZoneLabel" type="Label" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone8" unique_id=300000082]
+layout_mode = 2
+text = "Голени и стопы"
+
+[node name="PanelContainer" type="PanelContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone8" unique_id=300000084]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+size_flags_vertical = 3
+
+[node name="ItemsContainer" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/GridContainer/Zone8/PanelContainer" unique_id=300000083]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="BagsListPanel" type="PanelContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox" unique_id=300000091]
+layout_mode = 2
+custom_minimum_size = Vector2(140, 0)
+
+[node name="BagsListMargin" type="MarginContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/BagsListPanel" unique_id=300000092]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 6
+
+[node name="BagsListVBox" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/BagsListPanel/BagsListMargin" unique_id=300000093]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="BagsListLabel" type="Label" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/BagsListPanel/BagsListMargin/BagsListVBox" unique_id=300000094]
+layout_mode = 2
+text = "Сумки"
+
+[node name="BagsListScroll" type="ScrollContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/BagsListPanel/BagsListMargin/BagsListVBox" unique_id=300000095]
+layout_mode = 2
+size_flags_vertical = 3
+custom_minimum_size = Vector2(0, 80)
+
+[node name="BagsListContainer" type="VBoxContainer" parent="SidePanel/Margin/VBox/ScrollContainer/ContentHBox/BagsListPanel/BagsListMargin/BagsListVBox/BagsListScroll" unique_id=300000096]
+layout_mode = 2
+theme_override_constants/separation = 2
+size_flags_horizontal = 3
+
+[node name="InventoryManager" type="Node" parent="." unique_id=300000090]
+script = ExtResource("2_script")

@@ -1,0 +1,101 @@
+[
+  {
+    "model": "items.baseitemzonearmor",
+    "pk": 1,
+    "fields": {
+      "item_zone": 1,
+      "damage_type": 5,
+      "armor_value": 5.0,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.baseitemzonearmor",
+    "pk": 2,
+    "fields": {
+      "item_zone": 1,
+      "damage_type": 4,
+      "armor_value": 3.0,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.baseitemzonearmor",
+    "pk": 3,
+    "fields": {
+      "item_zone": 1,
+      "damage_type": 1,
+      "armor_value": 2.0,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.baseitemzonearmor",
+    "pk": 4,
+    "fields": {
+      "item_zone": 2,
+      "damage_type": 5,
+      "armor_value": 4.5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.baseitemzonearmor",
+    "pk": 5,
+    "fields": {
+      "item_zone": 2,
+      "damage_type": 4,
+      "armor_value": 2.5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.baseitemzonearmor",
+    "pk": 6,
+    "fields": {
+      "item_zone": 2,
+      "damage_type": 1,
+      "armor_value": 1.5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.baseitemzonearmor",
+    "pk": 7,
+    "fields": {
+      "item_zone": 3,
+      "damage_type": 5,
+      "armor_value": 4.0,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.baseitemzonearmor",
+    "pk": 8,
+    "fields": {
+      "item_zone": 3,
+      "damage_type": 4,
+      "armor_value": 2.0,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.baseitemzonearmor",
+    "pk": 9,
+    "fields": {
+      "item_zone": 3,
+      "damage_type": 1,
+      "armor_value": 1.0,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  }
+]

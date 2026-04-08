@@ -1,0 +1,38 @@
+[
+  {
+    "model": "items.iteminstancezonestate",
+    "pk": 1,
+    "fields": {
+      "item_instance": 4,
+      "item_zone": 1,
+      "current_durability": 30.0,
+      "max_durability": 30.0,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.iteminstancezonestate",
+    "pk": 2,
+    "fields": {
+      "item_instance": 4,
+      "item_zone": 2,
+      "current_durability": 25.0,
+      "max_durability": 40.0,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.iteminstancezonestate",
+    "pk": 3,
+    "fields": {
+      "item_instance": 4,
+      "item_zone": 3,
+      "current_durability": 50.0,
+      "max_durability": 50.0,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  }
+]

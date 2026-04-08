@@ -1,0 +1,564 @@
+[gd_scene load_steps=5 format=3 uid="uid://cGame01"]
+
+[ext_resource type="Script" path="res://scenes/Game.gd" id="1_game"]
+[ext_resource type="PackedScene" uid="uid://bFullscreenBtn01" path="res://scenes/ui/FullscreenButton.tscn" id="2_fsbtn"]
+[ext_resource type="Script" path="res://scenes/ui/RoundIconButton.gd" id="3_round_btn"]
+[ext_resource type="Texture2D" path="res://assets/icons/skills_sort.svg" id="4_sort_icon"]
+
+[node name="Game" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_game")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.05, 0.05, 0.07, 1)
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 48.0
+offset_top = 48.0
+offset_right = -48.0
+offset_bottom = -48.0
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="VBox" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Card" type="PanelContainer" parent="Margin/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CardMargin" type="MarginContainer" parent="Margin/VBox/Card"]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 16
+
+[node name="MainHBox" type="HBoxContainer" parent="Margin/VBox/Card/CardMargin"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 24
+
+[node name="LeftColumn" type="VBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(208, 0)
+theme_override_constants/separation = 12
+
+[node name="SavingThrowsPanel" type="PanelContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/LeftColumn"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 0)
+
+[node name="SavingThrowsMargin" type="MarginContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/LeftColumn/SavingThrowsPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="SavingThrowsVBox" type="VBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/LeftColumn/SavingThrowsPanel/SavingThrowsMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="SavingThrowsTitle" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/LeftColumn/SavingThrowsPanel/SavingThrowsMargin/SavingThrowsVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Персонаж"
+
+[node name="SavingThrowsList" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/LeftColumn/SavingThrowsPanel/SavingThrowsMargin/SavingThrowsVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Имя —, Возраст —, Пол —"
+autowrap_mode = 2
+
+[node name="AbilitiesPanel" type="PanelContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/LeftColumn"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 0)
+
+[node name="AbilitiesMargin" type="MarginContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/LeftColumn/AbilitiesPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="AbilitiesVBox" type="VBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/LeftColumn/AbilitiesPanel/AbilitiesMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="AbilitiesTitle" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/LeftColumn/AbilitiesPanel/AbilitiesMargin/AbilitiesVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Характеристики"
+
+[node name="AbilitiesGrid" type="GridContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/LeftColumn/AbilitiesPanel/AbilitiesMargin/AbilitiesVBox"]
+layout_mode = 2
+columns = 2
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 8
+
+[node name="ExtraStatsPanel" type="PanelContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/LeftColumn"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 0)
+
+[node name="ExtraStatsMargin" type="MarginContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/LeftColumn/ExtraStatsPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="ExtraStatsVBox" type="VBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/LeftColumn/ExtraStatsPanel/ExtraStatsMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ExtraStatsTitle" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/LeftColumn/ExtraStatsPanel/ExtraStatsMargin/ExtraStatsVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Доп. параметры"
+
+[node name="ExtraStatsWeight" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/LeftColumn/ExtraStatsPanel/ExtraStatsMargin/ExtraStatsVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Вес: 10.3 кг / 30 кг"
+
+[node name="ExtraStatsActionPoints" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/LeftColumn/ExtraStatsPanel/ExtraStatsMargin/ExtraStatsVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Очки действий: 0"
+
+[node name="ExtraStatsCrit" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/LeftColumn/ExtraStatsPanel/ExtraStatsMargin/ExtraStatsVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Крит: 02 / 98"
+
+[node name="SkillsColumn" type="VBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(208, 0)
+theme_override_constants/separation = 12
+
+[node name="SkillsPanel" type="PanelContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/SkillsColumn"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 0)
+
+[node name="SkillsMargin" type="MarginContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/SkillsColumn/SkillsPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="SkillsVBox" type="VBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/SkillsColumn/SkillsPanel/SkillsMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="SkillsTitle" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/SkillsColumn/SkillsPanel/SkillsMargin/SkillsVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Навыки"
+
+[node name="SkillsScroll" type="ScrollContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/SkillsColumn/SkillsPanel/SkillsMargin/SkillsVBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SkillsGrid" type="GridContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/SkillsColumn/SkillsPanel/SkillsMargin/SkillsVBox/SkillsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+columns = 5
+theme_override_constants/h_separation = 4
+theme_override_constants/v_separation = 6
+
+[node name="SkillsFooter" type="HBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/SkillsColumn/SkillsPanel/SkillsMargin/SkillsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="SkillsSettingsBtn" type="Button" parent="Margin/VBox/Card/CardMargin/MainHBox/SkillsColumn/SkillsPanel/SkillsMargin/SkillsVBox/SkillsFooter"]
+layout_mode = 2
+custom_minimum_size = Vector2(5, 5)
+flat = true
+text = ""
+
+[node name="SkillsSortBtn" type="Button" parent="Margin/VBox/Card/CardMargin/MainHBox/SkillsColumn/SkillsPanel/SkillsMargin/SkillsVBox/SkillsFooter"]
+layout_mode = 2
+custom_minimum_size = Vector2(5, 5)
+flat = true
+text = ""
+icon = ExtResource("4_sort_icon")
+
+[node name="CenterColumn" type="VBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="TopStatsHBox" type="HBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="HealthPanel" type="PanelContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 0)
+size_flags_horizontal = 0
+
+[node name="HealthMargin" type="MarginContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/HealthPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HealthHBox" type="HBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/HealthPanel/HealthMargin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="HealthControlsVBox" type="VBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/HealthPanel/HealthMargin/HealthHBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HealthPlusBtn" type="Button" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/HealthPanel/HealthMargin/HealthHBox/HealthControlsVBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(52, 13)
+text = "ЛЕЧИТЬ"
+
+[node name="HealthDeltaInput" type="LineEdit" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/HealthPanel/HealthMargin/HealthHBox/HealthControlsVBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(59, 17)
+text = "1"
+placeholder_text = "число"
+alignment = 1
+
+[node name="HealthMinusBtn" type="Button" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/HealthPanel/HealthMargin/HealthHBox/HealthControlsVBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(52, 13)
+text = "УРОН"
+
+[node name="HealthInfoVBox" type="VBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/HealthPanel/HealthMargin/HealthHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="HealthTitle" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/HealthPanel/HealthMargin/HealthHBox/HealthInfoVBox"]
+layout_mode = 2
+text = "Здоровье"
+
+[node name="HealthHeader" type="HBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/HealthPanel/HealthMargin/HealthHBox/HealthInfoVBox"]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="HealthCurrentTitle" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/HealthPanel/HealthMargin/HealthHBox/HealthInfoVBox/HealthHeader"]
+layout_mode = 2
+text = "ТЕКУЩЕЕ"
+
+[node name="HealthMaxTitle" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/HealthPanel/HealthMargin/HealthHBox/HealthInfoVBox/HealthHeader"]
+layout_mode = 2
+text = "МАКС"
+
+[node name="HealthValue" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/HealthPanel/HealthMargin/HealthHBox/HealthInfoVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 34
+text = "20 / 25"
+
+[node name="ManaPanel" type="PanelContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 0)
+size_flags_horizontal = 0
+
+[node name="ManaMargin" type="MarginContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/ManaPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="ManaHBox" type="HBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/ManaPanel/ManaMargin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ManaControlsVBox" type="VBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/ManaPanel/ManaMargin/ManaHBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ManaPlusBtn" type="Button" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/ManaPanel/ManaMargin/ManaHBox/ManaControlsVBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(52, 13)
+text = "ВОССТАНОВИТЬ"
+
+[node name="ManaDeltaInput" type="LineEdit" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/ManaPanel/ManaMargin/ManaHBox/ManaControlsVBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(59, 17)
+text = "1"
+placeholder_text = "число"
+alignment = 1
+
+[node name="ManaMinusBtn" type="Button" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/ManaPanel/ManaMargin/ManaHBox/ManaControlsVBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(52, 13)
+text = "ТРАТА"
+
+[node name="ManaInfoVBox" type="VBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/ManaPanel/ManaMargin/ManaHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="ManaTitle" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/ManaPanel/ManaMargin/ManaHBox/ManaInfoVBox"]
+layout_mode = 2
+text = "Мана"
+
+[node name="ManaHeader" type="HBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/ManaPanel/ManaMargin/ManaHBox/ManaInfoVBox"]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="ManaCurrentTitle" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/ManaPanel/ManaMargin/ManaHBox/ManaInfoVBox/ManaHeader"]
+layout_mode = 2
+text = "ТЕКУЩЕЕ"
+
+[node name="ManaMaxTitle" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/ManaPanel/ManaMargin/ManaHBox/ManaInfoVBox/ManaHeader"]
+layout_mode = 2
+text = "МАКС"
+
+[node name="ManaValue" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TopStatsHBox/ManaPanel/ManaMargin/ManaHBox/ManaInfoVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 34
+text = "20 / 25"
+
+[node name="TabsVBox" type="VBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TabsHBox" type="HBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TabActions" type="Button" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/TabsHBox"]
+layout_mode = 2
+toggle_mode = true
+button_pressed = true
+text = "ДЕЙСТВИЯ"
+
+[node name="TabPerks" type="Button" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/TabsHBox"]
+layout_mode = 2
+toggle_mode = true
+text = "ПЕРКИ"
+
+[node name="TabSpells" type="Button" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/TabsHBox"]
+layout_mode = 2
+toggle_mode = true
+text = "ЗАКЛИНАНИЯ"
+
+[node name="TabNotebook" type="Button" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/TabsHBox"]
+layout_mode = 2
+toggle_mode = true
+text = "БЛОКНОТ"
+
+[node name="ActionsPanel" type="PanelContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ActionsMargin" type="MarginContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/ActionsPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="ActionsVBox" type="VBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/ActionsPanel/ActionsMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ActionsHeader" type="HBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/ActionsPanel/ActionsMargin/ActionsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ActionsTitle" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/ActionsPanel/ActionsMargin/ActionsVBox/ActionsHeader"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Действия"
+
+[node name="ActionsPerRound" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/ActionsPanel/ActionsMargin/ActionsVBox/ActionsHeader"]
+layout_mode = 2
+text = "Атак за раунд: 1"
+
+[node name="ActionsContent" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/ActionsPanel/ActionsMargin/ActionsVBox"]
+layout_mode = 2
+text = "Список атак и действий будет здесь."
+
+[node name="PerksPanel" type="PanelContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox"]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="PerksMargin" type="MarginContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/PerksPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="PerksVBox" type="VBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/PerksPanel/PerksMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PerksTitle" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/PerksPanel/PerksMargin/PerksVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Перки"
+
+[node name="PerksContent" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/PerksPanel/PerksMargin/PerksVBox"]
+layout_mode = 2
+text = "Здесь позже появится список перков."
+
+[node name="SpellsPanel" type="PanelContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox"]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SpellsMargin" type="MarginContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/SpellsPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="SpellsVBox" type="VBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/SpellsPanel/SpellsMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="SpellsTitle" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/SpellsPanel/SpellsMargin/SpellsVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Заклинания"
+
+[node name="SpellsContent" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/SpellsPanel/SpellsMargin/SpellsVBox"]
+layout_mode = 2
+text = "Здесь позже появится список заклинаний."
+
+[node name="NotebookPanel" type="PanelContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox"]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="NotebookMargin" type="MarginContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/NotebookPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="NotebookVBox" type="VBoxContainer" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/NotebookPanel/NotebookMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="NotebookTitle" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/NotebookPanel/NotebookMargin/NotebookVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Блокнот"
+
+[node name="NotebookContent" type="Label" parent="Margin/VBox/Card/CardMargin/MainHBox/CenterColumn/TabsVBox/NotebookPanel/NotebookMargin/NotebookVBox"]
+layout_mode = 2
+text = "Здесь позже появятся записи."
+
+[node name="FullscreenBtn" parent="." instance=ExtResource("2_fsbtn")]
+
+[node name="GameActions" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -120.0
+offset_top = -179.0
+offset_right = -14.0
+offset_bottom = -14.0
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_bottom = 0
+
+[node name="VBox" type="VBoxContainer" parent="GameActions"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="ColumnVertical" type="VBoxContainer" parent="GameActions/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+size_flags_horizontal = 8
+
+[node name="CharacterBtn" type="Button" parent="GameActions/VBox/ColumnVertical"]
+layout_mode = 2
+size_flags_vertical = 0
+text = ""
+script = ExtResource("3_round_btn")
+
+[node name="InventoryBtn" type="Button" parent="GameActions/VBox/ColumnVertical"]
+layout_mode = 2
+size_flags_vertical = 0
+text = ""
+script = ExtResource("3_round_btn")
+
+[node name="RowHorizontal" type="HBoxContainer" parent="GameActions/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="MapBtn" type="Button" parent="GameActions/VBox/RowHorizontal"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = ""
+script = ExtResource("3_round_btn")
+
+[node name="D20Btn" type="Button" parent="GameActions/VBox/RowHorizontal"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = ""
+script = ExtResource("3_round_btn")
+
+[node name="GameActionsLeft" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_right = 0.0
+anchor_bottom = 1.0
+offset_left = 14.0
+offset_top = -61.0
+offset_right = 61.0
+offset_bottom = -14.0
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_bottom = 0
+
+[node name="RowLeft" type="HBoxContainer" parent="GameActionsLeft"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 0
+
+[node name="SettingsBtn" type="Button" parent="GameActionsLeft/RowLeft"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = ""
+script = ExtResource("3_round_btn")
+
+[node name="SettingsPopup" type="PopupMenu" parent="."]

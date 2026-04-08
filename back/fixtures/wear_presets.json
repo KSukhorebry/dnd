@@ -1,0 +1,28 @@
+[
+  {
+    "model": "items.wearpreset",
+    "pk": 1,
+    "fields": {
+      "base_item": 2,
+      "code": "normal",
+      "name": "Обычно",
+      "is_default": true,
+      "description": "Стандартное положение: предплечье→63, запястье→65, кисть→67.",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "items.wearpreset",
+    "pk": 2,
+    "fields": {
+      "base_item": 2,
+      "code": "rolled_up",
+      "name": "Закатано",
+      "is_default": false,
+      "description": "Предплечье закатано на запястье: зона 63 ложится на 65 сверху.",
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  }
+]

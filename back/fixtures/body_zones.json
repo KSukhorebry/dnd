@@ -1,0 +1,930 @@
+[
+  {
+    "model": "reference.bodyzonegroup",
+    "pk": 1,
+    "fields": {
+      "body_template": 1,
+      "code": "head_and_neck",
+      "name": "Голова и шея",
+      "sort_order": 1,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzonegroup",
+    "pk": 2,
+    "fields": {
+      "body_template": 1,
+      "code": "upper_torso",
+      "name": "Верхняя часть корпуса",
+      "sort_order": 2,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzonegroup",
+    "pk": 3,
+    "fields": {
+      "body_template": 1,
+      "code": "abdomen_lower_back",
+      "name": "Живот и поясница",
+      "sort_order": 3,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzonegroup",
+    "pk": 4,
+    "fields": {
+      "body_template": 1,
+      "code": "pelvis_groin",
+      "name": "Таз и пах",
+      "sort_order": 4,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzonegroup",
+    "pk": 5,
+    "fields": {
+      "body_template": 1,
+      "code": "shoulders_upper_arms",
+      "name": "Плечи / Верх рук",
+      "sort_order": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzonegroup",
+    "pk": 6,
+    "fields": {
+      "body_template": 1,
+      "code": "forearms_hands",
+      "name": "Предплечья и кисти",
+      "sort_order": 6,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzonegroup",
+    "pk": 7,
+    "fields": {
+      "body_template": 1,
+      "code": "thighs_upper_legs",
+      "name": "Бедра / Верх ног",
+      "sort_order": 7,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzonegroup",
+    "pk": 8,
+    "fields": {
+      "body_template": 1,
+      "code": "calves_feet",
+      "name": "Голени и стопы",
+      "sort_order": 8,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 1,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 1,
+      "zone_id": 11,
+      "name": "Макушка (верхняя часть черепа)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 2,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 1,
+      "zone_id": 12,
+      "name": "Правый глаз",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 3,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 1,
+      "zone_id": 13,
+      "name": "Левый глаз",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 4,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 1,
+      "zone_id": 14,
+      "name": "Центр лица (нос)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 5,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 1,
+      "zone_id": 15,
+      "name": "Левая скула",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 6,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 1,
+      "zone_id": 16,
+      "name": "Правая скула",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 7,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 1,
+      "zone_id": 17,
+      "name": "Подбородок и рот",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 8,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 1,
+      "zone_id": 18,
+      "name": "Шея",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 9,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 2,
+      "zone_id": 21,
+      "name": "Левое плечо (верх трапеции)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 10,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 2,
+      "zone_id": 22,
+      "name": "Яремная вырезка (низ горла)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 11,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 2,
+      "zone_id": 23,
+      "name": "Горло (центральная впадина шеи)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 12,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 2,
+      "zone_id": 24,
+      "name": "Правое плечо (верх трапеции)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 13,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 2,
+      "zone_id": 25,
+      "name": "Левая грудь (внешняя часть, ближе к подмышке)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 14,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 2,
+      "zone_id": 26,
+      "name": "Центр груди слева (область сердца / левая часть грудины)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 15,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 2,
+      "zone_id": 27,
+      "name": "Центр груди справа (правая часть грудины)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 16,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 2,
+      "zone_id": 28,
+      "name": "Правая грудь (внешняя часть)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 17,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 3,
+      "zone_id": 31,
+      "name": "Левое подреберье",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 18,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 3,
+      "zone_id": 32,
+      "name": "Солнечное сплетение",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 19,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 3,
+      "zone_id": 33,
+      "name": "Правое подреберье",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 20,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 3,
+      "zone_id": 34,
+      "name": "Правый бок (талия)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 21,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 3,
+      "zone_id": 35,
+      "name": "Левый бок (талия)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 22,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 3,
+      "zone_id": 36,
+      "name": "Пупок",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 23,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 3,
+      "zone_id": 37,
+      "name": "Низ живота справа (ближе к центру)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 24,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 3,
+      "zone_id": 38,
+      "name": "Правый бок, низ (переход к бедру)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 25,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 4,
+      "zone_id": 41,
+      "name": "Левый бок талии",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 26,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 4,
+      "zone_id": 42,
+      "name": "Центр поясницы/пресса (ниже пупка)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 27,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 4,
+      "zone_id": 43,
+      "name": "Правая часть поясницы",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 28,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 4,
+      "zone_id": 44,
+      "name": "Правый бок талии",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 29,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 4,
+      "zone_id": 45,
+      "name": "Левое бедро/пах (сгиб ноги)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 30,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 4,
+      "zone_id": 46,
+      "name": "Правое бедро/пах (сгиб ноги)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 31,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 4,
+      "zone_id": 47,
+      "name": "Лобковая кость (центр)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 32,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 4,
+      "zone_id": 48,
+      "name": "Внутренняя часть паха справа",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 33,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 5,
+      "zone_id": 51,
+      "name": "Плечевой сустав, дельта (левая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 34,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 5,
+      "zone_id": 52,
+      "name": "Плечевой сустав, дельта (правая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 35,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 5,
+      "zone_id": 53,
+      "name": "Верх бицепса (левая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 36,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 5,
+      "zone_id": 54,
+      "name": "Верх бицепса (правая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 37,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 5,
+      "zone_id": 55,
+      "name": "Низ бицепса, ближе к локтю (левая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 38,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 5,
+      "zone_id": 56,
+      "name": "Низ бицепса (правая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 39,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 5,
+      "zone_id": 57,
+      "name": "Локтевой сгиб (левая)",
+      "max_free_layers": 3,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 40,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 5,
+      "zone_id": 58,
+      "name": "Локтевой сгиб (правая)",
+      "max_free_layers": 3,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 41,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 6,
+      "zone_id": 61,
+      "name": "Верх предплечья у локтя (левая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 42,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 6,
+      "zone_id": 62,
+      "name": "Верх предплечья (правая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 43,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 6,
+      "zone_id": 63,
+      "name": "Середина предплечья (левая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 44,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 6,
+      "zone_id": 64,
+      "name": "Середина предплечья (правая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 45,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 6,
+      "zone_id": 65,
+      "name": "Запястье (левая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 46,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 6,
+      "zone_id": 66,
+      "name": "Запястье (правая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 47,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 6,
+      "zone_id": 67,
+      "name": "Кисть руки, ладонь/пальцы (левая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 48,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 6,
+      "zone_id": 68,
+      "name": "Кисть руки, ладонь/пальцы (правая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 49,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 7,
+      "zone_id": 71,
+      "name": "Верх бедра у таза (левая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 50,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 7,
+      "zone_id": 72,
+      "name": "Верх бедра (правая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 51,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 7,
+      "zone_id": 73,
+      "name": "Середина бедра (левая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 52,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 7,
+      "zone_id": 74,
+      "name": "Середина бедра (правая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 53,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 7,
+      "zone_id": 75,
+      "name": "Низ бедра, над коленом (левая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 54,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 7,
+      "zone_id": 76,
+      "name": "Низ бедра (правая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 55,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 7,
+      "zone_id": 77,
+      "name": "Коленная чашечка / под коленом (левая)",
+      "max_free_layers": 3,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 56,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 7,
+      "zone_id": 78,
+      "name": "Коленная чашечка (правая)",
+      "max_free_layers": 3,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 57,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 8,
+      "zone_id": 81,
+      "name": "Верх голени под коленом (левая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 58,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 8,
+      "zone_id": 82,
+      "name": "Верх голени (правая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 59,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 8,
+      "zone_id": 83,
+      "name": "Середина икры/голени (левая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 60,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 8,
+      "zone_id": 84,
+      "name": "Середина икры/голени (правая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 61,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 8,
+      "zone_id": 85,
+      "name": "Лодыжка/щиколотка (левая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 62,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 8,
+      "zone_id": 86,
+      "name": "Лодыжка/щиколотка (правая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 63,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 8,
+      "zone_id": 87,
+      "name": "Стопа (левая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "reference.bodyzone",
+    "pk": 64,
+    "fields": {
+      "body_template": 1,
+      "zone_group": 8,
+      "zone_id": 88,
+      "name": "Стопа (правая)",
+      "max_free_layers": 5,
+      "created_at": "2025-01-01T12:00:00Z",
+      "updated_at": "2025-01-01T12:00:00Z"
+    }
+  }
+]

@@ -1,0 +1,1338 @@
+[
+  {
+    "model": "reference.characterformula",
+    "pk": "two_handed_axe",
+    "fields": {
+      "terms": [
+        {
+          "stat": "strength",
+          "coef": 2.5
+        },
+        {
+          "stat": "dexterity",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "hand_axe",
+    "fields": {
+      "terms": [
+        {
+          "stat": "strength",
+          "coef": 2.0
+        },
+        {
+          "stat": "dexterity",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "short_sword",
+    "fields": {
+      "terms": [
+        {
+          "stat": "strength",
+          "coef": 1.0
+        },
+        {
+          "stat": "dexterity",
+          "coef": 2.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "sword",
+    "fields": {
+      "terms": [
+        {
+          "stat": "strength",
+          "coef": 1.5
+        },
+        {
+          "stat": "dexterity",
+          "coef": 1.5
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "longsword",
+    "fields": {
+      "terms": [
+        {
+          "stat": "strength",
+          "coef": 2.0
+        },
+        {
+          "stat": "dexterity",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "greatsword",
+    "fields": {
+      "terms": [
+        {
+          "stat": "strength",
+          "coef": 2.0
+        },
+        {
+          "stat": "dexterity",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "dagger",
+    "fields": {
+      "terms": [
+        {
+          "stat": "dexterity",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        },
+        {
+          "stat": "strength",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "staff",
+    "fields": {
+      "terms": [
+        {
+          "stat": "strength",
+          "coef": 1.0
+        },
+        {
+          "stat": "dexterity",
+          "coef": 1.0
+        },
+        {
+          "stat": "constitution",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "clubs",
+    "fields": {
+      "terms": [
+        {
+          "stat": "strength",
+          "coef": 1.5
+        },
+        {
+          "stat": "dexterity",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "whip",
+    "fields": {
+      "terms": [
+        {
+          "stat": "dexterity",
+          "coef": 1.5
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "shield",
+    "fields": {
+      "terms": [
+        {
+          "stat": "strength",
+          "coef": 1.0
+        },
+        {
+          "stat": "dexterity",
+          "coef": 1.0
+        },
+        {
+          "stat": "constitution",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "bow",
+    "fields": {
+      "terms": [
+        {
+          "stat": "dexterity",
+          "coef": 1.5
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "crossbow",
+    "fields": {
+      "terms": [
+        {
+          "stat": "strength",
+          "coef": 0.5
+        },
+        {
+          "stat": "dexterity",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.5
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "throwing",
+    "fields": {
+      "terms": [
+        {
+          "stat": "dexterity",
+          "coef": 1.5
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "ballistics",
+    "fields": {
+      "terms": [
+        {
+          "stat": "intelligence",
+          "coef": 0.5
+        },
+        {
+          "stat": "perception",
+          "coef": 1.5
+        },
+        {
+          "stat": "dexterity",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "unarmed",
+    "fields": {
+      "terms": [
+        {
+          "stat": "strength",
+          "coef": 1.0
+        },
+        {
+          "stat": "dexterity",
+          "coef": 1.5
+        },
+        {
+          "stat": "constitution",
+          "coef": 0.5
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "evasion",
+    "fields": {
+      "terms": [
+        {
+          "stat": "dexterity",
+          "coef": 1.5
+        },
+        {
+          "stat": "perception",
+          "coef": 1.5
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        },
+        {
+          "special": "10_minus_constitution",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "two_handed_firearms",
+    "fields": {
+      "terms": [
+        {
+          "stat": "perception",
+          "coef": 1.5
+        },
+        {
+          "stat": "dexterity",
+          "coef": 1.0
+        },
+        {
+          "stat": "intelligence",
+          "coef": 0.5
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "one_handed_firearms",
+    "fields": {
+      "terms": [
+        {
+          "stat": "dexterity",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "strength",
+          "coef": 0.5
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "conversation",
+    "fields": {
+      "terms": [
+        {
+          "stat": "spirit",
+          "coef": 1.0
+        },
+        {
+          "stat": "intelligence",
+          "coef": 1.0
+        },
+        {
+          "stat": "wisdom",
+          "coef": 2.0
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "meditation",
+    "fields": {
+      "terms": [
+        {
+          "stat": "spirit",
+          "coef": 2.0
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.0
+        },
+        {
+          "stat": "mind",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "trading",
+    "fields": {
+      "terms": [
+        {
+          "stat": "intelligence",
+          "coef": 1.5
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.0
+        },
+        {
+          "stat": "spirit",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "first_aid",
+    "fields": {
+      "terms": [
+        {
+          "stat": "intelligence",
+          "coef": 2.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "riding",
+    "fields": {
+      "terms": [
+        {
+          "stat": "dexterity",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "stamina",
+          "coef": 0.5
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "tracking",
+    "fields": {
+      "terms": [
+        {
+          "stat": "perception",
+          "coef": 2.0
+        },
+        {
+          "stat": "wisdom",
+          "coef": 0.5
+        },
+        {
+          "stat": "vision",
+          "coef": 0.5
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "disguise",
+    "fields": {
+      "terms": [
+        {
+          "stat": "dexterity",
+          "coef": 0.5
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "intelligence",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "stealth",
+    "fields": {
+      "terms": [
+        {
+          "stat": "dexterity",
+          "coef": 1.5
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "climbing",
+    "fields": {
+      "terms": [
+        {
+          "stat": "strength",
+          "coef": 0.5
+        },
+        {
+          "stat": "dexterity",
+          "coef": 1.5
+        },
+        {
+          "stat": "stamina",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 0.5
+        },
+        {
+          "special": "10_minus_constitution",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "pickpocket",
+    "fields": {
+      "terms": [
+        {
+          "stat": "dexterity",
+          "coef": 1.5
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "lockpicking",
+    "fields": {
+      "terms": [
+        {
+          "stat": "dexterity",
+          "coef": 1.5
+        },
+        {
+          "stat": "intelligence",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "intimidation",
+    "fields": {
+      "terms": [
+        {
+          "stat": "strength",
+          "coef": 1.0
+        },
+        {
+          "stat": "constitution",
+          "coef": 2.0
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "gaming",
+    "fields": {
+      "terms": [
+        {
+          "stat": "dexterity",
+          "coef": 0.5
+        },
+        {
+          "stat": "perception",
+          "coef": 1.5
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.5
+        },
+        {
+          "stat": "intelligence",
+          "coef": 0.5
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "singing",
+    "fields": {
+      "terms": [
+        {
+          "stat": "perception",
+          "coef": 1.5
+        },
+        {
+          "stat": "intelligence",
+          "coef": 0.5
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.0
+        },
+        {
+          "stat": "constitution",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "blacksmithing",
+    "fields": {
+      "terms": [
+        {
+          "stat": "strength",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "intelligence",
+          "coef": 1.5
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "mechanics",
+    "fields": {
+      "terms": [
+        {
+          "stat": "intelligence",
+          "coef": 2.0
+        },
+        {
+          "stat": "perception",
+          "coef": 0.5
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.5
+        },
+        {
+          "stat": "vision",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "alchemy",
+    "fields": {
+      "terms": [
+        {
+          "stat": "intelligence",
+          "coef": 1.5
+        },
+        {
+          "stat": "wisdom",
+          "coef": 2.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "vision",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "jewelcraft",
+    "fields": {
+      "terms": [
+        {
+          "stat": "dexterity",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "intelligence",
+          "coef": 2.0
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "archaeology",
+    "fields": {
+      "terms": [
+        {
+          "stat": "intelligence",
+          "coef": 3.0
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "herbalism",
+    "fields": {
+      "terms": [
+        {
+          "stat": "intelligence",
+          "coef": 2.0
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.5
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "traps",
+    "fields": {
+      "terms": [
+        {
+          "stat": "dexterity",
+          "coef": 1.0
+        },
+        {
+          "stat": "intelligence",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "general_magic",
+    "fields": {
+      "terms": [
+        {
+          "stat": "intelligence",
+          "coef": 1.0
+        },
+        {
+          "stat": "mind",
+          "coef": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "elemental",
+    "fields": {
+      "terms": [
+        {
+          "stat": "intelligence",
+          "coef": 1.0
+        },
+        {
+          "stat": "spirit",
+          "coef": 1.5
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.0
+        },
+        {
+          "stat": "vision",
+          "coef": 0.5
+        },
+        {
+          "skill_base": "general_magic"
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "rituals",
+    "fields": {
+      "terms": [
+        {
+          "stat": "intelligence",
+          "coef": 2.0
+        },
+        {
+          "stat": "spirit",
+          "coef": 1.0
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        },
+        {
+          "skill_base": "general_magic"
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "summoning",
+    "fields": {
+      "terms": [
+        {
+          "stat": "intelligence",
+          "coef": 1.0
+        },
+        {
+          "stat": "spirit",
+          "coef": 1.0
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.5
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        },
+        {
+          "skill_base": "general_magic"
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "buff_debuff",
+    "fields": {
+      "terms": [
+        {
+          "stat": "intelligence",
+          "coef": 1.5
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.0
+        },
+        {
+          "stat": "mind",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        },
+        {
+          "skill_base": "general_magic"
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "life_death",
+    "fields": {
+      "terms": [
+        {
+          "stat": "spirit",
+          "coef": 1.5
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.0
+        },
+        {
+          "stat": "intelligence",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        },
+        {
+          "skill_base": "general_magic"
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "runic_magic",
+    "fields": {
+      "terms": [
+        {
+          "stat": "intelligence",
+          "coef": 2.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        },
+        {
+          "skill_base": "general_magic"
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "blood_magic",
+    "fields": {
+      "terms": [
+        {
+          "stat": "spirit",
+          "coef": 1.0
+        },
+        {
+          "stat": "wisdom",
+          "coef": 1.5
+        },
+        {
+          "stat": "stamina",
+          "coef": 0.5
+        },
+        {
+          "stat": "luck",
+          "coef": 0.5
+        },
+        {
+          "skill_base": "general_magic"
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "nature_magic",
+    "fields": {
+      "terms": [
+        {
+          "stat": "wisdom",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "intelligence",
+          "coef": 1.0
+        },
+        {
+          "stat": "spirit",
+          "coef": 1.0
+        },
+        {
+          "skill_base": "general_magic"
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "illusion_telekinesis",
+    "fields": {
+      "terms": [
+        {
+          "stat": "intelligence",
+          "coef": 1.5
+        },
+        {
+          "stat": "mind",
+          "coef": 1.0
+        },
+        {
+          "stat": "perception",
+          "coef": 1.0
+        },
+        {
+          "stat": "luck",
+          "coef": 1.0
+        },
+        {
+          "skill_base": "general_magic"
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "telepathy",
+    "fields": {
+      "terms": [
+        {
+          "stat": "mind",
+          "coef": 2.0
+        },
+        {
+          "stat": "intelligence",
+          "coef": 1.0
+        },
+        {
+          "stat": "spirit",
+          "coef": 1.0
+        },
+        {
+          "stat": "wisdom",
+          "coef": 0.5
+        },
+        {
+          "skill_base": "general_magic"
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "hp",
+    "fields": {
+      "terms": [
+        {
+          "stat": "constitution",
+          "coef": 2
+        },
+        {
+          "stat": "stamina",
+          "coef": 2
+        },
+        {
+          "stat": "strength",
+          "coef": 1
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "action_points",
+    "fields": {
+      "terms": [
+        {
+          "stat": "dexterity",
+          "coef": 1
+        },
+        {
+          "constant": 10
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "mana",
+    "fields": {
+      "terms": [
+        {
+          "stat": "wisdom",
+          "coef": 3
+        },
+        {
+          "stat": "mind",
+          "coef": 3
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "carry_weight",
+    "fields": {
+      "terms": [
+        {
+          "stat": "strength",
+          "coef": 2
+        },
+        {
+          "stat": "constitution",
+          "coef": 3
+        },
+        {
+          "stat": "stamina",
+          "coef": 5
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "crit_hit_percent",
+    "fields": {
+      "terms": [
+        {
+          "stat": "luck",
+          "coef": 1
+        }
+      ]
+    }
+  },
+  {
+    "model": "reference.characterformula",
+    "pk": "crit_miss_percent",
+    "fields": {
+      "terms": [
+        {
+          "constant": 11.142857142857142
+        },
+        {
+          "stat": "luck",
+          "coef": -1.1428571428571428
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Меч",
+    "quantity": 1,
+    "covered_parts": []
+  },
+  {
+    "name": "Щит",
+    "quantity": 1,
+    "covered_parts": [11, 12]
+  },
+  {
+    "name": "Стрелы",
+    "quantity": 20,
+    "covered_parts": []
+  }
+]
